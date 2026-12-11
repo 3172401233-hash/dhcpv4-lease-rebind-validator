@@ -1,0 +1,13 @@
+{
+  "schema": "dhcpv4-lease-rebind-script/1",
+  "scenario": "relay-switch-incident",
+  "title": "DHCP relay switchover, reused relay labels, identity changes and replication races",
+  "description": "Deterministic virtual timeline used by `python -m dhcp_lease_rebind_validator validate examples/relay-switch-incident.json --strict`. The scenario descriptor expands to the same bootstrap and event sequence used by the acceptance campaign.",
+  "virtual_time_unit": "milliseconds",
+  "expected": {
+    "safe_invariant_violations": 0,
+    "handoff_duration_ms": 250,
+    "normal_renewal_success_rate_full": 1.0,
+    "duplicate_allocations": 0
+  }
+}
